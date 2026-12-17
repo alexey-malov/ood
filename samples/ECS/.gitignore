@@ -1,0 +1,4 @@
+.vs
+/out
+CMakeUserPresets.json
+opencode.jsonc

@@ -1,0 +1,6 @@
+function(add_catch_tests test_target lib_target)
+  add_executable(${test_target})
+  target_compile_features(${test_target} PRIVATE cxx_std_23)
+  target_link_libraries(${test_target} PRIVATE Catch2::Catch2WithMain ${lib_target})
+  catch_discover_tests(${test_target})
+endfunction()
